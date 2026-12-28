@@ -35,7 +35,7 @@
 
 <p>
 <picture><source media="(max-width: 620px)" srcset="./assets/contributions-heading-small.svg"><img src="./assets/contributions-heading.svg" width="100%" alt="Contributions"></picture><br>
-<picture><source media="(max-width: 620px)" srcset="./assets/activity-small.svg"><img src="./assets/activity.svg" width="100%" alt="74 public commits · 19 active days · 2025-12-29 to 2026-12-28"></picture>
+<picture><source media="(max-width: 620px)" srcset="./assets/activity-small.svg"><img src="./assets/activity.svg" width="100%" alt="109 contributions · 23 active days · 2025-12-28 to 2026-12-28"></picture>
 </p>
 
 [All repositories](https://github.com/sriram-gt?tab=repositories)
