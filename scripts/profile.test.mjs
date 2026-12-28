@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dayMs, iso, stats, refresh, parseCalendar } from './activity.mjs';
-import { waypoints, layout, lapSeconds } from './circuit.mjs';
+import { scanSeconds } from './circuit.mjs';
 import { chart } from './calendar.mjs';
 import { validate, outputsFor } from './render.mjs';
 
@@ -99,9 +99,9 @@ test('project descriptions are escaped, unsafe paths and unknown symbols rejecte
   assert.throws(()=>validate(config,marks));
 });
 
-test('the animated circuit does not change daily intensity or calendar labels',()=>{
+test('the light sweep does not change daily intensity or calendar labels',()=>{
   for(const compact of [false,true]) {
-    const frames=[0,1,4,lapSeconds].map(time=>chart(snapshot,compact,time));
+    const frames=[0,1,4,scanSeconds*(compact?2:1)].map(time=>chart(snapshot,compact,time));
     assert.equal(frames.at(-1),frames[0]);
     assert.notEqual(frames[1],frames[2]);
     const tiles=svg=>svg.match(/<rect [^>]+><title>[^<]+<\/title><\/rect>/g);
@@ -109,12 +109,12 @@ test('the animated circuit does not change daily intensity or calendar labels',(
     for(const frame of frames) assert.deepEqual(tiles(frame),tiles(frames[0]));
     const svg=chart(snapshot,compact);
     assert.match(svg,/prefers-reduced-motion:no-preference/);
-    assert.ok(svg.includes("animation: trail0 "+lapSeconds+"s linear infinite"));
+    assert.match(svg,/animation: travel/);
     assert.doesNotMatch(svg,/NaN|Infinity|undefined/);
   }
 });
 
-test('a newly active Sunday changes the path and the totals in a refresh',async()=>{
+test('a newly active Sunday changes the highlighted cells and totals in a refresh',async()=>{
   const {calendar,reply}=fixture();
   const before=parseCalendar(reply);
   const day=calendar.weeks[10].contributionDays[0];
@@ -125,10 +125,10 @@ test('a newly active Sunday changes the path and the totals in a refresh',async(
   assert.equal(stats(after).total,stats(before).total+1);
   const files=outputsFor(profile,after,marks);
   for(const small of [false,true]) {
-    assert.notDeepEqual(waypoints(before,small),waypoints(after,small));
+    assert.notEqual(chart(before,small),chart(after,small));
     const name='assets/activity'+(small?'-small':'')+'.svg';
     assert.ok(files.get(name).includes(day.date+' · 1'));
-    assert.ok(files.get(name).includes('8 contributions'));
+    assert.doesNotMatch(files.get(name),/\d+ contributions/);
   }
   // A later commit on the same day still updates the count and level.
   day.contributionCount=4;
@@ -139,34 +139,10 @@ test('a newly active Sunday changes the path and the totals in a refresh',async(
   assert.notEqual(chart(later),chart(after));
 });
 
-test('the lap runs between tiles and encloses all active days on each screen size',()=>{
-  const start=Date.parse(snapshot.start);
-  const full={...snapshot,days:{}};
-  for(let timestamp=start;timestamp<=Date.parse(snapshot.end);timestamp+=dayMs)
-    full.days[iso(timestamp)]=[1,1];
-  for(const data of [snapshot,{...snapshot,days:{}},full,parseCalendar(fixture().reply)]){
-    for(const small of [false,true]){
-      const pts=waypoints(data,small);
-      const {first,cols,step,sw,left,top,stride}=layout(data,small);
-      const margin=(step-sw)/2;
-      for(let timestamp=Date.parse(data.start);timestamp<=Date.parse(data.end);timestamp+=dayMs){
-        const idx=(timestamp-first)/dayMs;
-        const week=Math.floor(idx/7);
-        const x=left+(week%cols)*step+sw/2;
-        const y=top+Math.floor(week/cols)*stride+(idx%7)*step+sw/2;
-        let crossings=0;
-        for(let j=0;j<pts.length;j++){
-          const [u,v]=pts[j], [a,b]=pts.at(j-1);
-          assert.ok((u===a)!==(v===b));
-          const dx=Math.max(Math.min(u,a)-x,0,x-Math.max(u,a));
-          const dy=Math.max(Math.min(v,b)-y,0,y-Math.max(v,b));
-          assert.ok(Math.max(dx,dy)>=sw/2+margin-1e-6);
-          if((v>y)!==(b>y) && u>x)crossings++;
-        }
-        if(data.days[iso(timestamp)])assert.equal(crossings%2,1);
-      }
-    }
-  }
+test('the README links to the native calendar and omits duplicate totals',()=>{
+  const md=outputsFor(profile,snapshot,marks).get('README.md');
+  assert.match(md,/github.com\/sriram-gt#year-list-container/);
+  assert.doesNotMatch(md,/\d+ contributions/);
 });
 
 test('both calendar URLs change with the SVGs, even for a same-day contribution',()=>{

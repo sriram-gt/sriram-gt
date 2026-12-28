@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 
-import { stats } from './activity.mjs';
+
 import { projectSvg, heading } from './projects.mjs';
 import { chart } from './calendar.mjs';
 
@@ -113,7 +113,7 @@ ${tools}
 
 <p>
 ${responsive('contributions-heading','Contributions')}<br>
-${responsive('activity',stats(data).alt)}
+<a href="${owner}#year-list-container">${responsive('activity','Contribution history · Open the GitHub calendar')}</a>
 </p>
 
 [All repositories](${owner}?tab=repositories)
