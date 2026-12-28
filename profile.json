@@ -1,0 +1,53 @@
+{
+  "username": "sriram-gt",
+  "bannerAlt": "Sriram — Chennai, India · Automotive, AI systems and developer tools",
+  "projects": [
+    {
+      "repo": "stacklens",
+      "title": "StackLens",
+      "description": "Follow an HTTP route to its handler and the code that calls it.",
+      "icon": "stacklens",
+      "tech": "Python · FastAPI"
+    },
+    {
+      "repo": "vulnora",
+      "title": "Vulnora",
+      "description": "Find exposed secrets and vulnerable dependencies before you push.",
+      "icon": "vulnora",
+      "tech": "Python · TypeScript · React"
+    },
+    {
+      "repo": "ev-trip-planner",
+      "title": "EV Trip Planner India",
+      "description": "Plan charging stops using range figures reported by EV owners.",
+      "icon": "ev-trip-planner",
+      "tech": "Next.js · Google Maps"
+    }
+  ],
+  "more": [
+    {
+      "repo": "CyberSentinel",
+      "title": "CyberSentinel",
+      "description": "See which sign-ins triggered an alert and how they’re connected.",
+      "icon": "signal",
+      "tech": "Python · RAG"
+    },
+    {
+      "repo": "q-query",
+      "title": "Q-Query",
+      "description": "Explore which PostgreSQL indexes to keep under a storage limit.",
+      "icon": "index",
+      "tech": "PostgreSQL · Qiskit Aer"
+    }
+  ],
+  "stack": [
+    "python",
+    "typescript",
+    "react",
+    "nextdotjs",
+    "fastapi",
+    "postgresql",
+    "vite",
+    "git"
+  ]
+}

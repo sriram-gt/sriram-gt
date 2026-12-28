@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72">
+<title>Next.js</title>
+<style>
+  .mark { fill: #939daa }
+  text { fill: #aeb6c1 }
+  .shine { opacity: 0 }
+  @media (prefers-color-scheme: light) {
+    .mark { fill: #4d5664 }
+    text { fill: #434c58 }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .shine { animation: glint 12s 4.33s linear infinite }
+    @keyframes glint {
+      0% { opacity: 0; transform: translateX(-35px) }
+      2% { opacity: .75 }
+      8% { opacity: .75 }
+      10%,100% { opacity: 0; transform: translateX(35px) }
+    }
+  }
+</style>
+<defs>
+  <linearGradient id="light">
+    <stop stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cut"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></clipPath>
+</defs>
+<g transform="translate(31 7) scale(1.333333)">
+  <path class="mark" d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/>
+  <g clip-path="url(#cut)">
+    <g class="shine">
+      <path d="M10 0h13L14 24H1Z" fill="url(#light)"/>
+    </g>
+  </g>
+</g>
+<text x="47" y="61" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Next.js</text>
+</svg>

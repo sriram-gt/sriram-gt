@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72">
+<title>Vite</title>
+<style>
+  .mark { fill: #939daa }
+  text { fill: #aeb6c1 }
+  .shine { opacity: 0 }
+  @media (prefers-color-scheme: light) {
+    .mark { fill: #4d5664 }
+    text { fill: #434c58 }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .shine { animation: glint 12s 5.26s linear infinite }
+    @keyframes glint {
+      0% { opacity: 0; transform: translateX(-35px) }
+      2% { opacity: .75 }
+      8% { opacity: .75 }
+      10%,100% { opacity: 0; transform: translateX(35px) }
+    }
+  }
+</style>
+<defs>
+  <linearGradient id="light">
+    <stop stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cut"><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/></clipPath>
+</defs>
+<g transform="translate(31 7) scale(1.333333)">
+  <path class="mark" d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/>
+  <g clip-path="url(#cut)">
+    <g class="shine">
+      <path d="M10 0h13L14 24H1Z" fill="url(#light)"/>
+    </g>
+  </g>
+</g>
+<text x="47" y="61" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Vite</text>
+</svg>

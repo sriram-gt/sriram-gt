@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="72" viewBox="0 0 94 72">
+<title>FastAPI</title>
+<style>
+  .mark { fill: #939daa }
+  text { fill: #aeb6c1 }
+  .shine { opacity: 0 }
+  @media (prefers-color-scheme: light) {
+    .mark { fill: #4d5664 }
+    text { fill: #434c58 }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .shine { animation: glint 12s 4.64s linear infinite }
+    @keyframes glint {
+      0% { opacity: 0; transform: translateX(-35px) }
+      2% { opacity: .75 }
+      8% { opacity: .75 }
+      10%,100% { opacity: 0; transform: translateX(35px) }
+    }
+  }
+</style>
+<defs>
+  <linearGradient id="light">
+    <stop stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cut"><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></clipPath>
+</defs>
+<g transform="translate(31 7) scale(1.333333)">
+  <path class="mark" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/>
+  <g clip-path="url(#cut)">
+    <g class="shine">
+      <path d="M10 0h13L14 24H1Z" fill="url(#light)"/>
+    </g>
+  </g>
+</g>
+<text x="47" y="61" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">FastAPI</text>
+</svg>
