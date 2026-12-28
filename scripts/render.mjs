@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 
 import { stats } from './activity.mjs';
@@ -66,10 +67,16 @@ export function toolSvg({ label, path }, index) {
 </svg>\n`;
 }
 
-export function readme(config, data, marks) {
+export function readme(config, data, marks, grids = [chart(data),chart(data,true)]) {
+  // Give the calendar a fresh URL only when its rendered SVGs change.
+  const version = createHash('sha256').update(grids[0]).update(grids[1]).digest('hex').slice(0,16);
+  const calendar = 'https://raw.githubusercontent.com/'+config.username+'/'+config.username+'/main/assets/activity';
   const owner = 'https://github.com/' + config.username;
   function responsive(file,alt) {
-    return `<picture><source media="(max-width: 620px)" srcset="./assets/${file}-small.svg"><img src="./assets/${file}.svg" width="100%" alt="${escape(alt)}"></picture>`;
+    const url = suffix => file === 'activity'
+      ? calendar+suffix+'.svg?v='+version
+      : './assets/'+file+suffix+'.svg';
+    return `<picture><source media="(max-width: 620px)" srcset="${url('-small')}"><img src="${url('')}" width="100%" alt="${escape(alt)}"></picture>`;
   }
   function row(item) {
     const name = item.title+' — '+item.description+' '+item.tech;
@@ -115,15 +122,16 @@ ${responsive('activity',stats(data).alt)}
 
 export function outputsFor(config,data,marks) {
   validate(config,marks);
+  const grids = [chart(data), chart(data,true)];
   const outputs=new Map([
     ['assets/activity.json',JSON.stringify(data,null,2)+'\n'],
-    ['README.md',readme(config,data,marks)]
+    ['README.md',readme(config,data,marks,grids)]
   ]);
   for(const compact of [false,true]) {
     const suffix=(compact?'-small':'')+'.svg';
     for(const word of ['Projects','Tools','Contributions'])
       outputs.set('assets/'+word.toLowerCase()+'-heading'+suffix,heading(word,compact));
-    outputs.set('assets/activity'+suffix,chart(data,compact));
+    outputs.set('assets/activity'+suffix,grids[Number(compact)]);
     [...config.projects,...config.more].forEach((item,i)=>{
       outputs.set('assets/projects/'+item.repo+suffix,projectSvg(item,i,compact));
     });

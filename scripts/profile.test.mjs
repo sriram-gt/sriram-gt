@@ -168,3 +168,19 @@ test('the lap runs between tiles and encloses all active days on each screen siz
     }
   }
 });
+
+test('both calendar URLs change with the SVGs, even for a same-day contribution',()=>{
+  const {calendar,reply}=fixture();
+  const urls=()=>{
+    const files=outputsFor(profile,parseCalendar(reply),marks);
+    const links=files.get('README.md').match(/https:\/\/raw\.githubusercontent\.com\/sriram-gt\/sriram-gt\/main\/assets\/activity(?:-small)?\.svg\?v=[a-f0-9]{16}/g);
+    assert.equal(links?.length,2);
+    return links;
+  };
+  const before=urls();
+  assert.deepEqual(urls(),before);
+  calendar.weeks.flatMap(w=>w.contributionDays).find(day=>day.contributionCount>0).contributionCount++;
+  calendar.totalContributions++;
+  const after=urls();
+  for(const url of after)assert.ok(!before.includes(url));
+});
