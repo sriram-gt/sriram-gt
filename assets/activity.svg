@@ -358,8 +358,8 @@
 <rect x="755.5" y="165" width="10" height="10" rx="2.8" fill="#1c252e"><title>2026-11-28 · 0</title></rect>
 <rect x="770" y="78" width="10" height="10" rx="2.8" fill="#104631"><title>2026-11-29 · 2</title></rect>
 <rect x="770" y="92.5" width="10" height="10" rx="2.8" fill="#54d895"><title>2026-11-30 · 19</title></rect>
-<rect x="770" y="107" width="10" height="10" rx="2.8" fill="#54d895"><title>2026-12-01 · 12</title></rect>
-<rect x="770" y="121.5" width="10" height="10" rx="2.8" fill="#16744e"><title>2026-12-02 · 4</title></rect>
+<rect x="770" y="107" width="10" height="10" rx="2.8" fill="#20a46b"><title>2026-12-01 · 12</title></rect>
+<rect x="770" y="121.5" width="10" height="10" rx="2.8" fill="#104631"><title>2026-12-02 · 4</title></rect>
 <rect x="770" y="136" width="10" height="10" rx="2.8" fill="#20a46b"><title>2026-12-03 · 9</title></rect>
 <rect x="770" y="150.5" width="10" height="10" rx="2.8" fill="#16744e"><title>2026-12-04 · 5</title></rect>
 <rect x="770" y="165" width="10" height="10" rx="2.8" fill="#1c252e"><title>2026-12-05 · 0</title></rect>
@@ -388,8 +388,8 @@
 <rect x="828" y="78" width="10" height="10" rx="2.8" fill="#104631"><title>2026-12-27 · 3</title></rect>
 <rect x="828" y="92.5" width="10" height="10" rx="2.8" fill="#54d895"><title>2026-12-28 · 14</title></rect>
 <rect x="828" y="107" width="10" height="10" rx="2.8" fill="#1c252e"><title>2026-12-29 · 0</title></rect>
-<rect x="828" y="121.5" width="10" height="10" rx="2.8" fill="#20a46b"><title>2026-12-30 · 8</title></rect>
-<rect x="828" y="136" width="10" height="10" rx="2.8" fill="#16744e" stroke="#9be4bc" stroke-width="1.2"><title>2026-12-31 · 6</title></rect>
+<rect x="828" y="121.5" width="10" height="10" rx="2.8" fill="#16744e"><title>2026-12-30 · 8</title></rect>
+<rect x="828" y="136" width="10" height="10" rx="2.8" fill="#54d895" stroke="#9be4bc" stroke-width="1.2"><title>2026-12-31 · 16</title></rect>
 <defs>
     <clipPath id="area0"><rect x="73" y="73" width="766" height="107"/></clipPath>
     <clipPath id="lit0"><rect x="262.5" y="121.5" width="10" height="10" rx="2.8"/><rect x="262.5" y="136" width="10" height="10" rx="2.8"/><rect x="262.5" y="150.5" width="10" height="10" rx="2.8"/><rect x="306" y="107" width="10" height="10" rx="2.8"/><rect x="422" y="121.5" width="10" height="10" rx="2.8"/><rect x="451" y="121.5" width="10" height="10" rx="2.8"/><rect x="451" y="165" width="10" height="10" rx="2.8"/><rect x="465.5" y="121.5" width="10" height="10" rx="2.8"/><rect x="552.5" y="165" width="10" height="10" rx="2.8"/><rect x="596" y="78" width="10" height="10" rx="2.8"/><rect x="683" y="150.5" width="10" height="10" rx="2.8"/><rect x="726.5" y="107" width="10" height="10" rx="2.8"/><rect x="770" y="78" width="10" height="10" rx="2.8"/><rect x="770" y="92.5" width="10" height="10" rx="2.8"/><rect x="770" y="107" width="10" height="10" rx="2.8"/><rect x="770" y="121.5" width="10" height="10" rx="2.8"/><rect x="770" y="136" width="10" height="10" rx="2.8"/><rect x="770" y="150.5" width="10" height="10" rx="2.8"/><rect x="784.5" y="92.5" width="10" height="10" rx="2.8"/><rect x="813.5" y="150.5" width="10" height="10" rx="2.8"/><rect x="813.5" y="165" width="10" height="10" rx="2.8"/><rect x="828" y="78" width="10" height="10" rx="2.8"/><rect x="828" y="92.5" width="10" height="10" rx="2.8"/><rect x="828" y="121.5" width="10" height="10" rx="2.8"/><rect x="828" y="136" width="10" height="10" rx="2.8"/></clipPath>
