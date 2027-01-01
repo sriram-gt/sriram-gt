@@ -35,7 +35,7 @@
 
 <p>
 <picture><source media="(max-width: 620px)" srcset="./assets/contributions-heading-small.svg"><img src="./assets/contributions-heading.svg" width="100%" alt="Contributions"></picture><br>
-<a href="https://github.com/sriram-gt#year-list-container"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sriram-gt/sriram-gt/main/assets/activity-small.svg?v=5994db45fda38f8e"><img src="https://raw.githubusercontent.com/sriram-gt/sriram-gt/main/assets/activity.svg?v=5994db45fda38f8e" width="100%" alt="Contribution history · Open the GitHub calendar"></picture></a>
+<a href="https://github.com/sriram-gt#year-list-container"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/sriram-gt/sriram-gt/main/assets/activity-small.svg?v=f7242c980a6c71df"><img src="https://raw.githubusercontent.com/sriram-gt/sriram-gt/main/assets/activity.svg?v=f7242c980a6c71df" width="100%" alt="Contribution history · Open the GitHub calendar"></picture></a>
 </p>
 
 [All repositories](https://github.com/sriram-gt?tab=repositories)
