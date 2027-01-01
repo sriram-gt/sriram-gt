@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="408" height="350" viewBox="0 0 408 350" role="img" font-family="Arial, Helvetica, sans-serif">
-<title>Contribution history · Dec 28, 2025 – Dec 31, 2026</title>
+<title>Contribution history · Dec 28, 2025 – Jan 1, 2027</title>
 <rect x=".5" y=".5" width="407" height="349" rx="9" fill="#0a1115" stroke="#253832"/>
 <text x="15" y="29" fill="#dbe8e5" text-anchor="start" font-size="15">Past year</text>
-<text x="383" y="29" fill="#a4b4b6" text-anchor="end" font-size="11">Dec 28, 2025 – Dec 31, 2026</text>
+<text x="383" y="29" fill="#a4b4b6" text-anchor="end" font-size="11">Dec 28, 2025 – Jan 1, 2027</text>
 <defs><linearGradient id="afterglow"><stop stop-color="#befcea" stop-opacity="0"/><stop offset=".78" stop-color="#b0fce6" stop-opacity=".28"/><stop offset="1" stop-color="#effff9" stop-opacity=".76"/></linearGradient>
 <linearGradient id="haze"><stop stop-color="#ceffed" stop-opacity="0"/><stop offset=".5" stop-color="#ceffed" stop-opacity=".16"/><stop offset="1" stop-color="#ceffed" stop-opacity="0"/></linearGradient></defs>
 <style>@keyframes travel{from{transform:translateX(0)}to{transform:translateX(915.2px)}}</style>
@@ -406,10 +406,11 @@
 <rect x="361.9" y="213.5" width="8.6" height="8.6" rx="2.8" fill="#54d895"><title>2026-12-28 · 14</title></rect>
 <rect x="361.9" y="226" width="8.6" height="8.6" rx="2.8" fill="#1c252e"><title>2026-12-29 · 0</title></rect>
 <rect x="361.9" y="238.5" width="8.6" height="8.6" rx="2.8" fill="#16744e"><title>2026-12-30 · 8</title></rect>
-<rect x="361.9" y="251" width="8.6" height="8.6" rx="2.8" fill="#54d895" stroke="#9be4bc" stroke-width="1.2"><title>2026-12-31 · 16</title></rect>
+<rect x="361.9" y="251" width="8.6" height="8.6" rx="2.8" fill="#54d895"><title>2026-12-31 · 16</title></rect>
+<rect x="361.9" y="263.5" width="8.6" height="8.6" rx="2.8" fill="#104631" stroke="#9be4bc" stroke-width="1.2"><title>2027-01-01 · 4</title></rect>
 <defs>
     <clipPath id="area1"><rect x="48.4" y="196" width="335.6" height="93.6"/></clipPath>
-    <clipPath id="lit1"><rect x="49.4" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="124.4" y="276" width="8.6" height="8.6" rx="2.8"/><rect x="161.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="236.9" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="274.4" y="226" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="226" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="251" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="324.4" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="349.4" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="349.4" y="276" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="251" width="8.6" height="8.6" rx="2.8"/></clipPath>
+    <clipPath id="lit1"><rect x="49.4" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="124.4" y="276" width="8.6" height="8.6" rx="2.8"/><rect x="161.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="236.9" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="274.4" y="226" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="226" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="251" width="8.6" height="8.6" rx="2.8"/><rect x="311.9" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="324.4" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="349.4" y="263.5" width="8.6" height="8.6" rx="2.8"/><rect x="349.4" y="276" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="201" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="213.5" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="238.5" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="251" width="8.6" height="8.6" rx="2.8"/><rect x="361.9" y="263.5" width="8.6" height="8.6" rx="2.8"/></clipPath>
   </defs><style>.scan1{opacity:0}@media (prefers-reduced-motion:no-preference){.scan1{opacity:1;animation: travel 18s -9s linear infinite}}</style>
   <g clip-path="url(#area1)">
     <g clip-path="url(#lit1)"><g class="scan1" transform="translate(0 0)">
